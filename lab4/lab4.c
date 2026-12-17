@@ -32,7 +32,7 @@ int main() {
 			if (fd == -1)
 				continue; //poruka je vec ispisana
 			
-			char procitano[BLOCKS * BLOCK_SIZE];
+			char procitano[BLOCKS * BLOCK_SIZE + 1] = "";
 			while(1)
 			{
 				int citanje = procitaj(fd, tekst, broj_slova);
