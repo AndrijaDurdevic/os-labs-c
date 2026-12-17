@@ -43,6 +43,7 @@ int main() {
 				}
 				else
 				{
+					tekst[citanje] = '\0';
 					strcat(procitano, tekst);
 				}
 			}
