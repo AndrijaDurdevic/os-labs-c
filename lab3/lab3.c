@@ -108,8 +108,8 @@ void * kontrola_broja_dretvi(void * rbr) {
 
 //radi posao iz proslog zadatak
 void * obrada(void * rbr) {
-  pthread_mutex_lock( & m);
   while (nije_kraj) {
+    pthread_mutex_lock( & m);
     if (BROJ_DRETVI > POSTAVLJEN_BROJ_DRETVI && * id >= POSTAVLJEN_BROJ_DRETVI) {
       BROJ_DRETVI--;
       pthread_mutex_unlock( & m);
