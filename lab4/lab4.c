@@ -61,7 +61,7 @@ int main() {
 			if (posn)
 				*posn = '\0';
 			printf("Koliko puta da ga upisem u datoteku?\n");
-			fgets(naredba, TEXT, stdin);
+			fgets(naredba, sizeof(naredba), stdin);
 			sscanf(naredba, "%d", &koliko_puta);
 			for (i = 0; i < koliko_puta; i++)
 				zapisi(fd, tekst, strlen(tekst));
